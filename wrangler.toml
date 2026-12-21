@@ -1,0 +1,21 @@
+name = "metrocitycentre-reporting-service"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+REPORTING_ENABLED = "false"
+PUBLIC_BASE_URL = "https://metrocitycentre-reporting-service.donald-blair.workers.dev"
+TURNSTILE_SITE_KEY = ""
+CORS_ORIGINS = "https://metrocitycentre.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "metrocitycentre-reporting-db"
+database_id = "f9c8cb49-44c6-469d-8eba-6c258cf117fd"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["0 3 * * *"]
+
+# FUTURE DOMAIN: api.metrocitycentre.ca (only after registration)
