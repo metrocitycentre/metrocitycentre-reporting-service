@@ -1,0 +1,5 @@
+TURNSTILE_SECRET=local-development-only
+GITHUB_TOKEN=replace-me
+RESEND_API_KEY=replace-me
+EMAIL_FROM=verified@example.com
+IP_HASH_SECRET=replace-with-32-byte-random-value
